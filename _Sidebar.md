@@ -4,4 +4,4 @@
 * [To-Be Recruitment Model](https://github.com/DigiBP/DigiBP_Sakura/wiki/To-Be-Recruitment-Model)
 * [Tools and Software](https://github.com/DigiBP/DigiBP_Sakura/wiki/Tools-and-Software)
 * [Technical Process Flow](https://github.com/DigiBP/DigiBP_Sakura/wiki/Process-Flow)
-
+* [Project Challenges](https://github.com/DigiBP/DigiBP_Sakura/wiki/Project-Challenges)
