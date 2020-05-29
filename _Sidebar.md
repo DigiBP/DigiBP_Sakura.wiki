@@ -1,5 +1,5 @@
 **Wiki**
-*[Home](https://github.com/DigiBP/DigiBP_Sakura/wiki)
+* [Home](https://github.com/DigiBP/DigiBP_Sakura/wiki)
 
 **Table of Content**
 * [Introduction](https://github.com/DigiBP/DigiBP_Sakura/wiki/Introduction)
