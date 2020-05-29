@@ -1,2 +1,2 @@
 **Table of Content**
-* [Introduction]
+* [Introduction](https://github.com/DigiBP/DigiBP_Sakura/wiki/Introduction)
