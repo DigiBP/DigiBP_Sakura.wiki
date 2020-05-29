@@ -1,1 +1,1 @@
-Description about As-Is Model
+Description about As-Is Model and Shortcomings 
