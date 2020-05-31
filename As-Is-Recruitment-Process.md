@@ -6,7 +6,7 @@ Insert Diagram 1
 
 
 ## challenges 
-1.	No real time view on the whole process
-2.	Inefficient talent sourcing in regards of total time taken and costs incurred 
-3.	Building talent pools proactively
-4.	Non-Streamlined selection process 
+* 	No real time view on the whole process
+* 	Inefficient talent sourcing in regards of total time taken and costs incurred 
+* 	Building talent pools proactively
+* 	Non-Streamlined selection process 
