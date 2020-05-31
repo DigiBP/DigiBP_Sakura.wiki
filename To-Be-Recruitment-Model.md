@@ -14,9 +14,9 @@ Insert Pic 4
 
 ## Benefits 
 With the redefined process, Sakura tackled some of the challenges listed earlier. 
-1.	Ranking of candidates helped in establishing quick and efficient shortlisting of candidates. 
-2.	Achieved the real time overview of the recruitment process.
-3.	Prioritized queue for prospected candidates helped in quick onboarding and saved costs.
-4.	Ranking and Skill set identification helped in creating a backup talent pool for further job openings addressing the challenge of building talent pools proactively. 
-5.	The time required and the earlier human blockers ex Hr manager vacations etc are now better handled with a real time current status and easy handovers
-6.	 Additional feature of accepting job applicants using chatbots
+* 1.	Ranking of candidates helped in establishing quick and efficient shortlisting of candidates. 
+* 2.	Achieved the real time overview of the recruitment process.
+* 3.	Prioritized queue for prospected candidates helped in quick onboarding and saved costs.
+* 4.	Ranking and Skill set identification helped in creating a backup talent pool for further job openings addressing the challenge of building talent pools proactively. 
+* 5.	The time required and the earlier human blockers ex Hr manager vacations etc are now better handled with a real time current status and easy handovers
+* 6.	 Additional feature of accepting job applicants using chatbots
