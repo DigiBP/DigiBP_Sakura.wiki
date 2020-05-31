@@ -1,4 +1,3 @@
-## Tools and Applications
 HR-process tasks require service integration. This means the tasks are executable within the process automatically using various IT tools and software. Therefore, when these services trigger, access data from different IT tools and brings them together to digitalize the process. The list of tools used in the automation process is as follows:
 
 
