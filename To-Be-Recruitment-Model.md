@@ -10,9 +10,10 @@ Flow Diagram
 
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/TobeFlow.PNG)
 
-Insert Pic 3
+Insert Pic 3 - Tools / systems interactions Overview
 
-Insert Pic 4
+
+Insert Pic 4 - Camunda process diagram 
 
 ## Benefits 
 With the redefined process, Sakura tackled some of the challenges listed earlier. 
