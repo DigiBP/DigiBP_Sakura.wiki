@@ -6,7 +6,9 @@ Automation of job postings based on the technical managers requirements followed
 Two-line process to handle the shortlisted candidates is established, one for all the top scoring candidates with a priority pass and the other one for the qualified candidates.  
 Real time overview on where the process is / the workflow status / the action pending with is all achieved by the workflow system in place.
 
-Insert Pic 2
+Flow Diagram
+
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/TobeFlow.PNG)
 
 Insert Pic 3
 
