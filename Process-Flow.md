@@ -1,5 +1,7 @@
 ## Recruitment Assistant
 
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Capture2.JPG)
+
 
 
 
