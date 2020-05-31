@@ -1,4 +1,4 @@
-#  As-Is Model and Challenges
+#  As-Is Model 
 Finding suitable talents for the company who not only has the technical capabilities but also believes in company’s values is one of the core requirements. Sakura worked on most of its openings with networking, internal references, Job sites, University collaborations and external recruiting sourcing companies. 
 The current process is highly human dependent let that be with Hiring manager, HR, Onboarding staff etc.  Job postings, Screening of resumes, shortlisting them, Scheduling, interview process, negotiations, onboarding etc were all carried out as manual tasks. The real time view of the existing recruitment status is missing. 
 
