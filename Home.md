@@ -23,7 +23,7 @@ The current process is highly human dependent let that be with Hiring manager, H
 
 ## AS IS 
 
-
+Insert Diagram 1
 
 ## challenges 
 1.	No real time view on the whole process
