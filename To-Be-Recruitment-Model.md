@@ -15,7 +15,7 @@ Flow Diagram
 
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/TobeFlow.PNG)
 
-The details on the process is explained in section technical process flow. 
+Further details on the process are explained in section technical process flow. 
 
 ## Benefits 
 With the redefined process, Sakura tackled some of the challenges listed earlier. 
