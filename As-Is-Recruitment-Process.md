@@ -2,8 +2,7 @@
 Finding suitable talents for the company who not only has the technical capabilities but also believes in company’s values is a big challenge. Sakura worked on most of its openings with networking, internal references, Job sites, University collaborations and external recruiting sourcing companies. 
 The current process is highly human dependent let that be with Hiring manager, HR, Onboarding staff etc.  Job postings, Screening of resumes, shortlisting them, Scheduling, interview process, negotiations, onboarding etc were all carried out as manual tasks. The real time view of the existing recruitment status is missing. 
 
-![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/as.png)
-
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/as.png)
 
 ## challenges 
 * 	No real time view on the whole process
