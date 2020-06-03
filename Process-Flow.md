@@ -29,9 +29,9 @@ The following image shows the candidate's information captured from the Dialogfl
 The sheet is available [here](https://docs.google.com/spreadsheets/d/12YLb08DBI6vxIgrXpuvbe7dlthDZMRZcWsU1oKU8EQM/edit?usp=sharing)
 
 At this point a score is devised based on how closely the skills of a candidate (which have been broken up from their commas)...
-![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/scoring.png)
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Scoring.png)
 match those of the matching role created by the line manager or HR-assistant.
-![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/matching.png)
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Matching.png)
 
 Simultaneously this Integromat is triggered and moves candidates into 2 separate sheets, our first filtering.
-![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Scen1 - filtering.png)
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Scen1%20-%20Filtering.png)
