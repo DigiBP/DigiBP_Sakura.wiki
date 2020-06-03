@@ -5,7 +5,7 @@ Conversational Chatbot provide a personalized experience for every single applic
 
 ## Integration of DialogFlow Chatbot with Google Sheet 
 
-To capture basic information of the candidate from RecruitmentAssistant to the google sheet requires Integromat API. In Integromat RecruitmentAssistant scenario custom webhook captures information from Dialogflow instance and updates the rows in the Google Sheet. The following image shows the Integromat scenario.
+To capture basic information of the candidate from RecruitmentAssistant to the google sheet requires Integromat API. In Integromat RecruitmentAssistant scenario custom webhook captures information from Dialogflow instance and then add and updates the rows in the Google Sheet. The following image shows the Integromat scenario.
 
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Capture11.JPG)
 
