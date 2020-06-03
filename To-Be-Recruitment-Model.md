@@ -13,7 +13,7 @@ Real time overview on where the process is / the workflow status / the action pe
 
 Flow Diagram
 
-![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/TobeFlow.PNG)
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/TobeFlow.PNG)
 
 Further details on the process are explained in section technical process flow. 
 
