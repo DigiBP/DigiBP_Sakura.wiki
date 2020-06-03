@@ -1,7 +1,7 @@
 ## Recruitment Assistant
 Conversational Chatbot provide a personalized experience for every single applicant. Employing a predefined list of questions, RecruitmentAssistant is collecting basic candidate information. They can screen candidates through questions about their experience, skills and qualifications. Using RecruitmentAssistant allows recruiters to save time from routine work and repetitive tasks, giving them more time for proactive sourcing, and doing more value added tasks. Chatbot responds immediately to queries, also answers multiple questions without any sign of impatience and fatigue. This gives an excellent user experience to candidates as their questions are answered quickly.The following image shows how the RecruitmentAssistant captures candidate information:
 
-![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Capture2.JPG)
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Capture2.JPG)
 
 ## Integration of DialogFlow Chatbot with Google Sheet 
 
