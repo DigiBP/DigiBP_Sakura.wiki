@@ -35,9 +35,18 @@ match those of the matching role created by the line manager or HR-assistant.
 
 Simultaneously this Integromat is triggered and moves candidates into 2 separate sheets, our first filtering.
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Scen1%20-%20Filtering.png)
-Candidates with scores of higher than 4 are automatically filtered out and receive an email notification that their application has been rejected. Everyone with score of 4 or higher proceeds to the next stage and will make it at the very least to the first telephone interview stage.
+Candidates with scores of higher than 4 are automatically filtered out and receive an email notification that their application has been rejected. Everyone with a score of 4 or higher proceeds to the next stage and will make it at the very least to the first telephone interview stage.
 
 When the next service task triggers, it starts an Integromat scenario that brings the next viable candidate through the system.
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/2.Fetch%20Candidates%20for%20Interview.png)
-The evidence of the candidate info being pulles can be seen in the show candidate user task...
+The evidence of the candidate info being pulled can be seen in the show candidate user task...
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Show%20Candidate%20User.png)
+
+Users with a high-score such as the above candidate, skip past the telephone interview stage and are invited for an interview...
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/High%20Scor.png)
+
+The service task along the above path triggers the following Integromat scenario...
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/6.%20Interview%20Invites.png)
+
+Which triggers an email...
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Invite.png)
