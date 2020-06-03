@@ -11,4 +11,4 @@ To capture basic information of the candidate from RecruitmentAssistant to the g
 
 The following image shows the candidate's information captured from the Dialogflow RecruitmentAssistant in Google Sheet.
 
-![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Capture3.JPG)
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Capture3.JPG)
