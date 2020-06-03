@@ -12,3 +12,6 @@ HR-process tasks require service integration. This means the tasks are executabl
 | Google Forms | Google Forms is a survey administration app that is included in the Google office suite. Google Forms is a used to get applicants details for expediting the recruitment process |
 | Dialogflow | Dialogflow is a natural language understanding platform used to design and integrate a conversational user interface into apps. Dialogflow is used for the designing of the RecruitmentAssistant chatbot where applicant can interact about the job opening |
 | Google Sheet | Google Sheet is a spreadsheet program included in Google office suite. Google Sheets used to store and filter the applicant details using formulas. |
+| Google Mail | Google Mail is a built-in mail function. Google Mail used to send to communicate with the prospective candidates by sending the rejection and acceptance mail to the candidates. |
+| Doodle | Doodle is the simplest way to schedule meetings with clients, colleagues, or friends Doodle is used to schedule interviews. |
+| Eledo | Eledo is online PDF service allowing you to design PDF template and create document with dynamic data. Eledo is used to generate pdf contract with the candidate information and employment details. |
