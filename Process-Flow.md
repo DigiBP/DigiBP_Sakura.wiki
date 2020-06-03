@@ -1,5 +1,18 @@
-## Recruitment Assistant
-Conversational Chatbot provide a personalized experience for every single applicant. Employing a predefined list of questions, RecruitmentAssistant is collecting basic candidate information. They can screen candidates through questions about their experience, skills and qualifications. Using RecruitmentAssistant allows recruiters to save time from routine work and repetitive tasks, giving them more time for proactive sourcing, and doing more value added tasks. Chatbot responds immediately to queries, also answers multiple questions without any sign of impatience and fatigue. This gives an excellent user experience to candidates as their questions are answered quickly.The following image shows how the RecruitmentAssistant captures candidate information:
+# Recruitment Assistant
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Process%20Flow.png)
+
+The process begins in Camunda when a user clicks the start process button...
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Start%20Recruitment.png)
+
+The user then carries out the user task by clicking the link and filling out the Google Form with their desired newly created role.
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Task1-Create%20a%20role.png)
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Google%20Form.png)
+
+Which is connected to a Google Sheet...
+https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Google%20Sheet%20-%20New%20Role.png
+
+## In the meantime...
+Conversational Chatbot provides a personalized experience for every single applicant. Employing a predefined list of questions, RecruitmentAssistant is collecting basic candidate information. They can screen candidates through questions about their experience, skills, and qualifications. Using RecruitmentAssistant allows recruiters to save time from routine work and repetitive tasks, giving them more time for proactive sourcing, and doing more value-added tasks. Chatbot responds immediately to queries, also answers multiple questions without any sign of impatience and fatigue. This gives an excellent user experience to candidates as their questions are answered quickly. The following image shows how the RecruitmentAssistant captures candidate information:
 
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Capture2.JPG)
 
@@ -12,3 +25,13 @@ To capture basic information of the candidate from RecruitmentAssistant to the g
 The following image shows the candidate's information captured from the Dialogflow RecruitmentAssistant in Google Sheet.
 
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Capture3.JPG)
+
+The sheet is available [here](https://docs.google.com/spreadsheets/d/12YLb08DBI6vxIgrXpuvbe7dlthDZMRZcWsU1oKU8EQM/edit?usp=sharing)
+
+At this point a score is devised based on how closely the skills of a candidate (which have been broken up from their commas)...
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/scoring.png)
+match those of the matching role created by the line manager or HR-assistant.
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/matching.png)
+
+Simultaneously this Integromat is triggered and moves candidates into 2 separate sheets, our first filtering.
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Scen1 - filtering.png)
