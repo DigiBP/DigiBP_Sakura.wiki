@@ -1,5 +1,7 @@
 # Recruitment Assistant
 
+You can find a demo video of our process, here [Sakura Demo Video](https://drive.google.com/drive/folders/1Ebxf5ByZlBqTvfQZZZwCPu6j0LsJkb_o?usp=sharing)
+
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Process%20Flow.png)
 
 The process begins in Camunda when a user clicks the start process button...
