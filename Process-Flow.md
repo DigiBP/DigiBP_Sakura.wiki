@@ -50,3 +50,17 @@ The service task along the above path triggers the following Integromat scenario
 
 Which triggers an email...
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Invite.png)
+
+## Unsuccessful
+If the candidate is rejected at any point during the process, like during the in-person interview here:
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/user%20-%20failed%20interview.png)
+
+They will receive a rejection email...
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Rejection%20email.png)
+which is carried out by an Integromat scenario...
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/Integro-rejection.png)
+
+## The search continues
+The process is reactivated by the line manager or HR rep, and the process begins again, and the service task grabs the next viable (and next highest-rated candidate). By appending each processed candidate with an X in the Google Sheet and then filtering out X's at the start of the Integromat scenario, we ensure that no candidate is fetched twice.
+
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/next%20viable%20candidate.png)
