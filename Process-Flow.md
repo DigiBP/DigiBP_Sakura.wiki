@@ -64,3 +64,17 @@ which is carried out by an Integromat scenario...
 The process is reactivated by the line manager or HR rep, and the process begins again, and the service task grabs the next viable (and next highest-rated candidate). By appending each processed candidate with an X in the Google Sheet and then filtering out X's at the start of the Integromat scenario, we ensure that no candidate is fetched twice.
 
 ![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/next%20viable%20candidate.png)
+
+This time the candidate (as (s)he has a score higher than 1) has to go through 2 rounds of interviews... 
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/telephone%20process.png)
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/telephone%20acceptance.png)
+
+This time the candidate has been accepted and makes it past the interview stages and is offered the chance to negotiate a contract, a user task for a member of HR.
+
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/user%20-%20negotiate%20contract.png)
+
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/HR%20user%20-%20neogtiation.png)
+
+The candidate has, of course, been receiving email updates with his progress...
+
+![](https://github.com/DigiBP/DigiBP_Sakura/blob/master/Documentation/Wiki/email%20collecting.png)
